@@ -1,0 +1,53 @@
+# Build outputs
+bin/
+obj/
+artifacts/
+outputs/
+
+# Local SDK/runtime cache
+.dotnet/
+
+# Scratch workspace
+work/
+
+# Visual Studio / Rider / VS Code local state
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Test and coverage output
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+*.trx
+
+# NuGet and MSBuild generated files
+*.nupkg
+*.snupkg
+project.assets.json
+project.nuget.cache
+*.nuget.g.props
+*.nuget.g.targets
+*.nuget.dgspec.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Machine/user configuration
+.env
+.env.*
+secrets.*
+*.pfx
+*.p12
+*.key
+
+# Generated image sources not used by the app
+src/ResolutionSwitcher/Assets/app-icon-source.png
